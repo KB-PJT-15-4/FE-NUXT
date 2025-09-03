@@ -1,0 +1,20 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "~/*": ["./src/*"]
+    },
+    "types": ["nuxt", "@pinia/nuxt"]
+  },
+  "include": [
+    "src",
+    "nuxt.config.ts",
+    "app.config.ts",
+    "src/**/*.ts",
+    "src/**/*.vue",
+    "src/**/*.d.ts",
+    ".nuxt/**.*.d.ts"
+  ]
+}
